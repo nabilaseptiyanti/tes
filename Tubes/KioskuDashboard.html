@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KiosKU</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+<style>
+body { background:#f8fafc; font-family: Inter, sans-serif; }
+</style>
+</head>
+
+<body class="min-h-screen">
+
+<!-- HEADER -->
+<header class="bg-[#0060AF] text-white rounded-b-3xl">
+  <div class="max-w-md mx-auto flex justify-between items-center p-4">
+    <div class="flex items-center gap-3">
+      <a href="main_dashboard.html" class="bg-white/20 p-2 rounded-full">
+        <i class="ph-bold ph-arrow-left"></i>
+      </a>
+      <h1 class="font-bold text-lg">Dashboard KiosKU</h1>
+    </div>
+    <a href="kiosku_edit.html" class="bg-white/20 px-3 py-2 rounded-lg text-sm font-semibold">
+      Edit
+    </a>
+  </div>
+</header>
+
+<!-- CONTENT -->
+<main class="max-w-md mx-auto p-4 space-y-6 pb-20">
+
+<!-- INFO KIOS -->
+<section class="bg-white p-4 rounded-2xl shadow">
+  <h2 class="font-bold text text-green-700 -[#003D79] mb-2 flex items-center gap-2">
+    <i class="ph-bold ph-storefront"></i> Lapak Aktif
+  </h2>
+  <div class="text-sm space-y-1">
+    <div class="flex justify-between"><span>Nama</span><b>Kios Makmur Jaya</b></div>
+    <div class="flex justify-between"><span>ID</span><b>L-B23 / 001</b></div>
+    <div class="flex justify-between">
+      <span>Status</span>
+      <span class="text-green-600 bg-green-100 px-2 rounded-full text-xs">Aktif</span>
+    </div>
+  </div>
+</section>
+
+<!-- RINGKASAN -->
+<section>
+<h2 class="font-bold text-[#003D79] mb-3 flex flex-col gap-2">
+  <i class="ph-bold ph-chart-bar"></i> Ringkasan Bulan Ini
+</h2>
+
+<div class="grid grid-cols-2 gap-3">
+  <div class="bg-white p-4 rounded-xl shadow border-t-4 border-green-500">
+    <p class="text-xs text-gray-500">Pemasukan</p>
+    <h3 class="font-bold text-lg">Rp 12,5 Jt</h3>
+  </div>
+  <div class="bg-white p-4 rounded-xl shadow border-t-4 border-red-500">
+    <p class="text-xs text-gray-500">Pengeluaran</p>
+    <h3 class="font-bold text-lg">Rp 1,15 Jt</h3>
+  </div>
+  <div class="bg-white p-4 rounded-xl shadow border-t-4 border-blue-500">
+    <p class="text-xs text-gray-500">Transaksi</p>
+    <h3 class="font-bold text-lg">452</h3>
+  </div>
+  <div class="bg-white p-4 rounded-xl shadow border-t-4 border-[#003D79]">
+    <p class="text-xs text-gray-500">Laba Bersih</p>
+    <h3 class="font-bold text-lg">Rp 11,35 Jt</h3>
+  </div>
+</div>
+</section>
+
+<!-- TRANSAKSI TERAKHIR -->
+<section>
+<div class="flex justify-between items-center mb-3">
+  <h2 class="font-bold text-[#003D79] flex items-center gap-2">
+    <i class="ph-bold ph-list-dashes"></i> Transaksi Terakhir
+  </h2>
+  <a href="history_list.html" class="text-sm text-[#0060AF]">Lihat Semua</a>
+</div>
+
+<div class="space-y-3">
+  <div class="bg-white p-3 rounded-xl shadow flex justify-between">
+    <div class="flex gap-3">
+      <div class="w-9 h-9 bg-green-100 text-green-600 rounded-lg flex items-center justify-center">
+        <i class="ph-bold ph-plus"></i>
+      </div>
+      <div>
+        <p class="font-bold text-sm">Penjualan QRIS</p>
+        <p class="text-xs text-gray-500">Hari ini • 15:30</p>
+      </div>
+    </div>
+    <p class="font-bold text-green-600">+150.000</p>
+  </div>
+
+  <div class="bg-white p-3 rounded-xl shadow flex justify-between">
+    <div class="flex gap-3">
+      <div class="w-9 h-9 bg-red-100 text-red-600 rounded-lg flex items-center justify-center">
+        <i class="ph-bold ph-minus"></i>
+      </div>
+      <div>
+        <p class="font-bold text-sm">Bayar Retribusi</p>
+        <p class="text-xs text-gray-500">Kemarin • 10:00</p>
+      </div>
+    </div>
+    <p class="font-bold text-red-600">-250.000</p>
+  </div>
+</div>
+</section>
+
+</main>
+
+</body>
+</html>

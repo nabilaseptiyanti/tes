@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom Colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        background: "#040B21",
+                        secondaryBg: "#090A27",
+                        grayText: "#8690A0",
+                        thirdText: "#d8d8d8",
+                        orange: "#F7B742",
+                    },
+                },
+            },
+        };
+    </script>
+
+    <title>Portfolio</title>
+</head>
+
+<body class="bg-background text-white">
+
+    <!-- NAVBAR -->
+    <nav class="text-white w-full flex flex-row justify-between items-center py-5 px-10 bg-secondaryBg">
+
+        <!-- Kiri -->
+        <h1 class="font-bold text-xl">Nabila Septiyanti</h1>
+
+        <!-- Kanan -->
+        <div class="flex flex-row gap-10 text-thirdText text-lg font-semibold">
+            <a href="halaman utama.html" class="hover:text-white">About</a>
+            <a href="portofolio.html">Portfolio</a>
+            <a href="techstack">Tech Stack</a>
+        </div>
+    </nav>
+
+    <!-- SECTION ATAS: ABOUT + PHOTO + STATS -->
+    <section id="about" class="max-w-6xl mx-auto px-6 py-20 grid grid-cols-1 lg:grid-cols-7 gap-16">
+
+        <!-- ABOUT -->
+        <div class="col-span-3 flex flex-col gap-6">
+            <h2 class="text-xl font-semibold text-grayText">Full Stack Developer</h2>
+
+            <h1 class="text-5xl font-bold leading-tight">Stefan William Shakeseeper</h1>
+
+            <div class="w-[180px] h-1 bg-orange"></div>
+
+            <p class="text-thirdText text-lg leading-relaxed text-justify">
+                I am a Full-Stack Developer with a passion for creating beautiful and
+                functional websites. I have a strong foundation in web development and 
+                I am constantly learning new technologies and frameworks to improve my skills.
+            </p>
+
+            <a href="#" class="text-orange font-medium text-lg">Let's Talk -></a>
+        </div>
+
+        <!-- PHOTO -->
+        <div class="col-span-2 w-full h-[480px] rounded-lg overflow-hidden">
+            <img src="loopy.jpg" class="w-full h-full object-cover">
+        </div>
+
+        <!-- STATS -->
+        <div class="col-span-2 flex flex-col justify-between gap-14">
+
+            <div>
+                <p class="text-grayText text-sm">Years of Experience</p>
+                <h3 class="text-6xl font-bold">2+</h3>
+            </div>
+
+            <div>
+                <p class="text-grayText text-sm">Complete Project</p>
+                <h3 class="text-6xl font-bold">3+</h3>
+            </div>
+
+            <div>
+                <p class="text-grayText text-sm">Event Organizer</p>
+                <h3 class="text-6xl font-bold">3+</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- TECH STACK -->
+    <section id="techstack" class="max-w-6xl mx-auto mt-10 px-6">
+
+        <h2 class="text-2xl font-bold mb-5">Tech Stack</h2>
+
+        <!-- Kotak background -->
+        <ul class="w-full bg-secondaryBg p-6 rounded-xl flex justify-between items-center">
+
+            <li class="flex flex-col items-center gap-2">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Laravel.svg"
+                    class="w-12 hover:opacity-70 transition duration-200">
+                <p class="text-grayText text-sm">Laravel</p>
+            </li>
+
+            <li class="flex flex-col items-center gap-2">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg"
+                    class="w-12 hover:opacity-70 transition duration-200">
+                <p class="text-grayText text-sm">Tailwind</p>
+            </li>
+
+            <li class="flex flex-col items-center gap-2">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Bootstrap.png"
+                    class="w-12 hover:opacity-70 transition duration-200">
+                <p class="text-grayText text-sm">Bootstrap</p>
+            </li>
+
+            <li class="flex flex-col items-center gap-2">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/0/0a/MySQL_textlogo.svg"
+                    class="w-12 hover:opacity-70 transition duration-200">
+                <p class="text-grayText text-sm">MySQL</p>
+            </li>
+
+            <li class="flex flex-col items-center gap-2">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg"
+                    class="w-12 hover:opacity-70 transition duration-200">
+                <p class="text-grayText text-sm">React</p>
+            </li>
+
+            <li class="flex flex-col items-center gap-2">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Icono_de_GitHub.svg"
+                    class="w-12 hover:opacity-70 transition duration-200">
+                <p class="text-grayText text-sm">Github</p>
+            </li>
+
+        </ul>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-secondaryBg py-8 mt-10">
+        <div class="max-w-6xl mx-auto px-6 flex justify-between text-grayText">
+            <p>© 2025 bilaww. All rights reserved.</p>
+            <p>Made with billut</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

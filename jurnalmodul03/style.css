@@ -1,0 +1,71 @@
+header p{
+    font-size: 1.lem;
+    color: #555;
+}
+
+.profile, .experience, .education {
+    margin-bottom: 20px;
+}
+h2{
+    background: #e2e2e2;
+    padding: 10px;
+    border-radius: 5px;
+}
+.job, .degree {
+    margin-bottom: 15px;
+}
+.job h3, .degree h3 {
+    font-size: 1.2em;
+    color: #333;
+}
+.job p, .degree p{
+    color: #555;
+}
+
+ul{
+    list-style:disc;
+    margin-left:  20px;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    border-top: 2px solid white;
+    margin-top: 20px;
+    font-size: 0.9em;
+    color: #777;
+}
+
+/*Style untuk link galeri di halaman utama */
+.galerry-link {
+    margin-top: 20px;
+}
+.galerry-link a{
+    text-decoration: none;
+    color: #007bff;
+    font-size: 18px;
+}
+.galerry-link a:hover {
+    text-decoration: underline;
+}
+
+/*Style untuk halaman galeri*/
+.galelery {
+    margin-top: 20px;
+}
+.galelery h2{
+    font-size: 24px;
+    margin-bottom: 10px
+}
+.gallery-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px,1fr));
+    gap: 10px
+}
+.gallery-grid img {
+    width:100%;
+    height: auto;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0.2);
+}

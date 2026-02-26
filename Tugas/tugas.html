@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Laut Biru Cafe - Selamat Datang Nabila</title>
+  <style>
+    :root{
+      --nav-height: 70px;
+      --accent: #c78f5a;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto;color:#222;background:#fafafa;padding-top:var(--nav-height);}
+
+    /* NAVBAR */
+    .navbar{
+      position:fixed;
+      top:0;left:0;right:0;
+      height:var(--nav-height);
+      display:flex;align-items:center;gap:1rem;
+      padding:0 1.25rem;
+      background:rgba(0,0,0,0.5);
+      color:#fff;
+      backdrop-filter:blur(6px);
+      z-index:1000;
+    }
+
+    .brand{
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      gap:2px;
+      font-weight:700;
+    }
+
+    .brand .title{
+      display:flex;
+      align-items:center;
+      gap:0.5rem;
+      font-size:1rem;
+    }
+
+    .brand .logo{
+      width:32px;height:32px;border-radius:6px;
+      background:linear-gradient(135deg,var(--accent),#f2cfa6);
+      display:inline-block;
+    }
+
+    .brand .welcome{
+      font-size:0.85rem;
+      font-weight:400;
+      color:#f8e8d9;
+    }
+
+    /* menu di kanan */
+    nav.menu{margin-left:auto;}
+    nav.menu ul{display:flex;list-style:none;gap:0.75rem;}
+    nav.menu a{
+      color:white;text-decoration:none;padding:0.45rem 0.7rem;border-radius:6px;
+      transition:all .2s;font-weight:600;font-size:0.95rem;
+    }
+    nav.menu a:hover{background:rgba(255,255,255,0.12);transform:translateY(-2px);}
+    nav.menu a.active{background:var(--accent);color:#fff;}
+
+    /* HERO */
+    .hero{position:relative;min-height:calc(100vh - var(--nav-height));display:flex;align-items:center;justify-content:flex-start;overflow:hidden;color:white;}
+    .hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;filter:brightness(0.55);}
+    .hero .hero-inner{position:relative;z-index:2;padding:2.5rem;max-width:700px;}
+    .hero h1{font-size:clamp(1.6rem,3.6vw,3rem);margin-bottom:0.5rem;color:#fff;}
+    .hero p{font-size:1rem;opacity:0.9;margin-bottom:1rem;}
+    .hero .cta{padding:0.6rem 1rem;background:var(--accent);color:#fff;border-radius:10px;text-decoration:none;font-weight:700;}
+
+    /* CONTENT */
+    .content{padding:2.25rem 1.25rem;max-width:1100px;margin:auto;}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-top:1rem;}
+    .card{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,0.06);}
+    .thumb{height:150px;background-position:center;background-size:cover;}
+    .meta{padding:0.75rem 0.9rem;}
+    .title{font-weight:700;font-size:1rem;}
+    .desc{font-size:0.85rem;opacity:0.7;}
+  </style>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="brand">
+      <div class="title">
+        <span class="logo"></span>
+        <span>Laut Biru Cafe</span>
+      </div>
+      <div class="welcome">Selamat Datang, Nabila ☕</div>
+    </div>
+
+    <nav class="menu">
+      <ul>
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <video autoplay muted loop playsinline>
+      <source src="https://cdn.pixabay.com/vimeo/358877959/pexels-cottonbro-studio-6193426.mp4?hash=ed1f0f2d0c2f" type="video/mp4">
+    </video>
+    <div class="hero-inner">
+      <h1>Freshly Brewed, Just for You</h1>
+      <p>Temukan kopi terbaik, suasana nyaman, dan gallery foto yang menggoda. Scroll turun untuk melihat lebih banyak.</p>
+      <a class="cta" href="#gallery">Lihat Gallery</a>
+    </div>
+  </section>
+
+  <!-- CONTENT -->
+  <main class="content">
+    <section id="menu">
+      <h2>Menu Pilihan</h2>
+      <p>Beberapa menu unggulan kami — kopi, pastry, dan minuman spesial.</p>
+    </section>
+
+    <section id="gallery">
+      <h2>Gallery</h2>
+      <div class="gallery">
+        <div class="card">
+          <div class="thumb" style="background-image:url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=60');"></div>
+          <div class="meta">
+            <div class="title">Morning Espresso</div>
+            <div class="desc">Shot sempurna untuk pagi</div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="thumb" style="background-image:url('https://images.unsplash.com/photo-1521302080395-3a3b2b5e7a5c?auto=format&fit=crop&w=800&q=60');"></div>
+          <div class="meta">
+            <div class="title">Latte Art</div>
+            <div class="desc">Seni di atas kopi</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>Tentang</h2>
+      <p>Contoh tugas: navbar fix di atas, video hero loop, gallery, dan hover effect.</p>
+    </section>
+  </main>
+</body>
+</html>

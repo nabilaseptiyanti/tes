@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        background: "#040B21",
+                        secondaryBg: "#090A27",
+                        grayText: "#8690A0",
+                        thirdText: "#d8d8d8",
+                        orange: "#F7B742",
+                    },
+                },
+            },
+        };
+    </script>
+
+    <title>Portfolio</title>
+</head>
+
+<body class="bg-background text-white">
+
+    <!-- NAVBAR -->
+    <nav class="text-white w-full flex flex-row justify-between items-center py-5 px-10 bg-secondaryBg">
+        <h1 class="font-bold text-xl">billa</h1>
+
+        <div class="flex flex-row gap-10 text-thirdText text-lg font-semibold">
+            <a href="index.html" class="hover:text-white">About</a>
+            <a href="portofolio.html" class="text-sky-400">Portfolio</a>
+            <a href="#techstack" class="hover:text-white">Tech Stack</a>
+        </div>
+    </nav>
+
+    <!-- PORTFOLIO SECTION -->
+    <section id="portfolio" class="max-w-6xl mx-auto px-6 py-16">
+
+        <div class="flex justify-between items-center mb-6">
+            <h2 class="text-3xl font-semibold">My Portfolio</h2>
+            <a href="#" class="text-grayText hover:text-white">See All →</a>
+        </div>
+
+        <!-- CARD WRAPPER -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 bg-secondaryBg p-10 rounded-xl">
+
+            <!-- CARD 1 -->
+            <div class="bg-background rounded-xl overflow-hidden shadow-lg hover:scale-105 transition">
+                <img src="download (2).jpg"
+                     class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <h3 class="text-white font-bold text-lg">Kopi Kenangan</h3>
+                    <p class="text-grayText text-sm">Website</p>
+                </div>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="bg-background rounded-xl overflow-hidden shadow-lg hover:scale-105 transition">
+                <img src="download (2).jpg"
+                     class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <h3 class="text-white font-bold text-lg">Kopi Kenangan 1</h3>
+                    <p class="text-grayText text-sm">Website</p>
+                </div>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="bg-background rounded-xl overflow-hidden shadow-lg hover:scale-105 transition">
+                <img src="download (2).jpg"
+                     class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <h3 class="text-white font-bold text-lg">Kopi kenangan 2</h3>
+                    <p class="text-grayText text-sm">Mobile App</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-secondaryBg py-8 mt-10">
+        <div class="max-w-6xl mx-auto px-6 flex justify-between text-grayText">
+            <p>© 2025 bilaww. All rights reserved.</p>
+            <p>Made with billut and TailwindCSS</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

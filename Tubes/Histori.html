@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Detail Transaksi</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+<style>
+body { background:#f8fafc; font-family: Inter, sans-serif; }
+</style>
+</head>
+
+<body class="min-h-screen">
+
+<!-- HEADER -->
+<header class="bg-[#0060AF] text-white rounded-b-3xl pt-8 pb-24 px-6 text-center">
+  <div class="flex justify-between items-center mb-6">
+    <button onclick="history.back()" class="bg-white/20 p-2 rounded-full">
+      <i class="ph-bold ph-arrow-left"></i>
+    </button>
+    <h1 class="font-bold">Rincian Transaksi</h1>
+    <div class="w-8"></div>
+  </div>
+
+  <div class="flex flex-col items-center">
+    <div class="w-14 h-14 bg-white/20 rounded-full flex items-center justify-center mb-2">
+      <i id="statusIcon" class="ph-fill text-3xl"></i>
+    </div>
+    <p id="statusText" class="text-sm uppercase">Berhasil</p>
+    <h2 id="totalAmount" class="text-3xl font-extrabold mt-2">Rp 0</h2>
+  </div>
+</header>
+
+<!-- STRUK -->
+<main class="px-5 -mt-20 pb-10">
+<div class="bg-white rounded-2xl shadow overflow-hidden">
+
+  <div class="p-6 space-y-3 text-sm">
+    <div class="flex justify-between"><span class="text-gray-400">Layanan</span><b id="trxType">-</b></div>
+    <div class="flex justify-between"><span class="text-gray-400">Waktu</span><b id="trxDate">-</b></div>
+    <div class="flex justify-between"><span class="text-gray-400">ID</span><b id="trxId">-</b></div>
+  </div>
+
+  <hr class="border-dashed">
+
+  <div class="p-6 bg-gray-50 space-y-3 text-sm">
+    <div class="flex justify-between"><span>Nominal</span><b id="amountBasic">Rp 0</b></div>
+    <div class="flex justify-between"><span>Biaya Admin</span><b id="amountFee">Rp 0</b></div>
+    <hr class="border-dashed">
+    <div class="flex justify-between text-base font-bold">
+      <span>Total</span>
+      <span id="amountTotal" class="text-[#0060AF]">Rp 0</span>
+    </div>
+  </div>
+</div>
+
+<!-- BUTTON -->
+<div class="mt-6 space-y-3">
+  <button class="w-full bg-[#0060AF] text-white py-3 rounded-xl font-bold flex justify-center gap-2">
+    <i class="ph-bold ph-download-simple"></i> Simpan Bukti
+  </button>
+  <button class="w-full bg-white border py-3 rounded-xl font-bold text-gray-600 flex justify-center gap-2">
+    <i class="ph-bold ph-warning-circle"></i> Laporkan Masalah
+  </button>
+</div>
+</main>
+
+<script>
+const data = {
+  type:'Retribusi Kebersihan',
+  date:'25 Nov 2025 • 10:30',
+  id:'INV/20251125/R001',
+  amount:50000,
+  fee:0,
+  status:'success'
+};
+
+const rupiah = n => 'Rp ' + n.toLocaleString('id-ID');
+
+trxType.textContent = data.type;
+trxDate.textContent = data.date;
+trxId.textContent = data.id;
+amountBasic.textContent = rupiah(data.amount);
+amountFee.textContent = rupiah(data.fee);
+
+const total = data.amount + data.fee;
+amountTotal.textContent = totalAmount.textContent = rupiah(total);
+
+if (data.status === 'success') {
+  statusIcon.classList.add('ph-check','text-white');
+  statusText.textContent = 'Transaksi Berhasil';
+} else {
+  statusIcon.classList.add('ph-x','text-red-300');
+  statusText.textContent = 'Transaksi Gagal';
+}
+</script>
+
+</body>
+</html>

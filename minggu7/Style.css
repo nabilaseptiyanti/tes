@@ -1,0 +1,38 @@
+.feature {
+    background: #f3f3f3;
+    border: 1px solid #ddd;
+    padding: 16px;
+    margin: 16px;
+    text-align: center;
+}
+
+*{
+margin: 0;
+paddling: 0;
+box-sizing: border-box;
+}
+
+.hero {
+    heighth: 100vh;
+    background: -0-linear-gradient(to right, #b68973, #f6e7df);
+    color: #f0aa87;
+    font-size: 2rem;
+    padding: 2rem;
+}
+
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px, 1fr));
+    gap: 1rem;
+    margin: 0 3rem;
+}
+
+@media (max-width: 600px) {
+    .hero {
+        font-size: 1.5rem;
+        padding: 1rem;
+    }
+    .feature-list {
+        flex-direction: colum;
+    }
+}

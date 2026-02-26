@@ -1,0 +1,124 @@
+.feature{
+    background: #f3f3f3;
+    border: 1px solid #ddd;
+    padding: 16px;
+    margin: 16px;
+    text-align: center;
+    flex-grow: 2rem;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.hero {
+  position: relative; /* penting agar elemen di dalamnya bisa diatur posisi absolut */
+  height: 100vh;
+  width: 100vw;
+  color: rgb(251, 250, 249);
+  font-size: 1.5rem;
+  display: flex; /* untuk memudahkan centering */
+  justify-content: center; /* posisi horizontal ke tengah */
+  align-items: center; /* posisi vertikal ke tengah */
+  text-align: center; /* teks di tengah */
+  overflow: hidden; /* agar video tidak keluar dari area hero */
+  margin-top: 66px;
+  border-radius: 5px;
+}
+
+.feature-list{
+    display: flex;
+    justify-content: center;
+    margin: 3rem 1rem;
+    gap: 1rem;
+}
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.2rem;
+    margin: 0 3rem;
+}
+.gallery .item{
+    background: #c1a57b;
+    height: 250px;
+    border-radius: 8px;
+}
+.gallery img {
+  width: 80%;
+  height: 250px; /* tinggi gambar */
+  object-fit: cover; /* biar gambar tidak ketarik */
+  border-radius: 10px;
+  display: block;
+}
+
+@media (max-width: 600px){
+    .hero {
+        font-size: 1.5rem;
+        padding: 1rem;
+    }
+    .feature-list {
+        flex-direction: column;
+    }
+}
+header { /*JIKA SEMUA HEADER KAMU ADALAH NAVBAR MAKA BUAT POSITION: FIXED NYA DISINI */
+  background-color: #999fa1;
+  color: #2a5272;
+  position: fixed; 
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 15px 40px;  
+  display: flex;
+  justify-content: space-between; 
+  z-index: 1000; /* agar tidak terhimpit elemen lain*/
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+ nav ul li a:hover {
+  color: #f2eef0; /* membuat menu agar berubah warna jika di hover */
+}
+.hero-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 114.5%;
+  transform: translate(-50%, -50%); /* menggeser posisi elemen tanpa mengubah alur layout aslinya (tidak memengaruhi elemen lain)*/
+  object-fit: cover; /* video tidak ketarik */
+  z-index: -1; /* menentukan tumpukan ke berapa */
+}
+nav {
+    display: flex;
+    justify-content: flex-end;
+    padding: 0rem;
+    align-items: center;
+}
+nav ul {
+  list-style: none;
+  display: flex; /* membuat berbaris*/
+  gap: 2rem; 
+  margin: 0;
+  padding: 0;
+}
+nav ul li a {
+  color: #224d71;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+  padding: 10px 0;
+}
+body {
+    padding-top: 65px;
+    height: 100%; /* mengatur tinggi*/
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+.section-hero div {
+    display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+footer {
+  justify-content: center;
+}
